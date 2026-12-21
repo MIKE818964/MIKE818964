@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T12:15:07Z",
+  "generatedAt": "2026-12-21T15:18:48Z",
   "window": {
     "hours": 24,
-    "from": "2026-12-19T12:15:07Z",
-    "to": "2026-12-20T12:15:07Z",
+    "from": "2026-12-20T15:18:48Z",
+    "to": "2026-12-21T15:18:48Z",
     "clock": "chain time (checkpoint timestamp)"
   },
   "killmails_24h": 0,
